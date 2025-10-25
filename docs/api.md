@@ -192,7 +192,7 @@
 
 ### 5. 잔액 조회 API
 
-- **EndPoint:** `/users/balance`
+- **EndPoint:** `/balance`
 - **Method:** `GET`
 - **Headers:**
     - `Authorization`: Bearer {token}
@@ -239,7 +239,7 @@
 
 ### 6. 잔액 충전 API
 
-- **EndPoint:** `/users/charge`
+- **EndPoint:** `/balance/charge`
 - **Method:** `POST`
 - **Headers:**
     - `Authorization`: Bearer {token}
